@@ -1,0 +1,13 @@
+# Ignore compiled files
+calculator
+*.exe
+*.out
+*.o
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore IDE files (VS Code, etc.)
+.vscode/
+
+
